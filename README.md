@@ -1,4 +1,4 @@
-# Mixtape
+# Mixtape v2.0.0
 
 A lightweight Windows desktop utility for streaming YouTube audio and archiving playlists to MP3, wrapped in a native Windows 11 frosted-glass interface.
 
