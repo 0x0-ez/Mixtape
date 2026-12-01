@@ -33,7 +33,7 @@ if errorlevel 1 (
     exit /b 1
 )
 
-"%BUILD_ENV%\Scripts\python.exe" -m PyInstaller --noconfirm --clean --onefile --windowed --name "Mixtape" --icon "%~dp0image\app.ico" --add-data "%~dp0image\app.ico;image" --collect-all yt_dlp --collect-all imageio_ffmpeg --distpath "." --workpath "build\pyinstaller-release" --specpath "build" app.py
+"%BUILD_ENV%\Scripts\python.exe" -m PyInstaller --noconfirm --clean --onefile --windowed --name "Mixtape" --icon "%~dp0image\app.ico" --add-data "%~dp0image\app.ico;image" --collect-all yt_dlp --collect-all imageio_ffmpeg --collect-all PySide6 --distpath "." --workpath "build\pyinstaller-release" --specpath "build" app.py
 if errorlevel 1 (
     echo The executable build failed.
     pause
