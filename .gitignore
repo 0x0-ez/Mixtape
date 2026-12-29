@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.exe
+*.spec
+.mcp.json
+.env
+.env.*
+*.log
+.yt-dlp-download-archive.txt
+image/*
+!image/pulse.ico
+!image/player.png
+!image/converter.png
+*.zip
